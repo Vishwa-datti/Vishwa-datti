@@ -33,11 +33,7 @@
 
 ---
 
-# 📚 Certifications
-
-- AWS Solutions Architecture Simulation  
-- McKinsey Forward Program  
-- Deloitte Technology Job Simulation  
+ 
 
 ---
 
